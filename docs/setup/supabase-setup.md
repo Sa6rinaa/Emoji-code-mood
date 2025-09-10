@@ -387,13 +387,3 @@ Votre application **Emoji Code Mood** avec Supabase est maintenant opérationnel
 
 ## 🆚 Comparaison Firebase vs Supabase
 
-| Fonctionnalité | Firebase | Supabase | Gagnant |
-|---|---|---|---|
-| **Setup** | 15 min | 5 min | 🏆 Supabase |
-| **Base de données** | NoSQL | PostgreSQL | 🏆 Supabase |
-| **Interface admin** | Basique | Avancée | 🏆 Supabase |
-| **Requêtes complexes** | Limitées | SQL complet | 🏆 Supabase |
-| **Temps réel** | ✅ | ✅ | 🤝 Égalité |
-| **Écosystème** | Mature | En croissance | 🏆 Firebase |
-| **Open source** | ❌ | ✅ | 🏆 Supabase |
-| **Quotas gratuits** | Corrects | Généreux | 🏆 Supabase |
