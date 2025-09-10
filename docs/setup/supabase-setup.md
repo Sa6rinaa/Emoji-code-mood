@@ -397,15 +397,3 @@ Votre application **Emoji Code Mood** avec Supabase est maintenant opérationnel
 | **Écosystème** | Mature | En croissance | 🏆 Firebase |
 | **Open source** | ❌ | ✅ | 🏆 Supabase |
 | **Quotas gratuits** | Corrects | Généreux | 🏆 Supabase |
-
-## 🚀 Prochaines Étapes
-
-Après la configuration Supabase :
-
-1. **🧪 Testez** intensivement avec vos étudiants
-2. **📊 Explorez** le dashboard analytics de Supabase
-3. **🔧 Personnalisez** les règles de sécurité selon vos besoins
-4. **📈 Analysez** les données pour adapter vos cours
-5. **🤝 Partagez** votre configuration avec d'autres enseignants
-
-**Bon coding mood ! 🎭⚡**
